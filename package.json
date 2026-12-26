@@ -1,0 +1,12 @@
+{
+  "name": "pizza-dough-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-contained TypeScript pizza dough calculator using baker's percentages",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/calculator.test.ts",
+    "serve": "node scripts/serve.mjs"
+  }
+}
