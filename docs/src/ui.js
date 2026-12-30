@@ -37,8 +37,8 @@ export function mountCalculatorUI(
   container.innerHTML = `
     <main class="calculator-shell">
       <header class="page-header">
-        <h1>Pizza Dough Calculator</h1>
-        <p class="subtitle">Dynamic baker’s percentage calculator for pizza dough.</p>
+        <h1>Sisu Stone Fired</h1>
+        <p class="subtitle">Pizza Dough Calculator</p>
       </header>
 
       <section class="panel controls-panel no-print" aria-label="Calculator inputs">
